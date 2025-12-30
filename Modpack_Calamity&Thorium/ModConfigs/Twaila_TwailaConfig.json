@@ -1,0 +1,48 @@
+{
+  "DisplayContent": {
+    "NpcContent": {
+      "ShowBuffs": 1,
+      "ShowNpcPreferences": 1,
+      "HappinessColors": {
+        "LoveColor": {
+          "Color": "73, 215, 43, 255"
+        },
+        "LikeColor": {
+          "Color": "220, 215, 31, 255"
+        },
+        "DislikeColor": {
+          "Color": "224, 111, 28, 255"
+        },
+        "HateColor": {
+          "Color": "232, 56, 31, 255"
+        }
+      }
+    },
+    "ShowPickaxe": 1,
+    "ShowWire": 1,
+    "ShowActuator": 1,
+    "ShowPaint": 1,
+    "ShowCoating": 1,
+    "ShowContainedItems": 1
+  },
+  "PanelPositionData": {
+    "ClosedInventory": {
+      "AnchorPosX": 872
+    },
+    "OpenInventory": {
+      "AnchorPosX": 872
+    },
+    "InFullscreenMap": {
+      "AnchorPosX": 872
+    }
+  },
+  "CurrentContext": {
+    "Index": 4
+  },
+  "PanelColor": {
+    "Color": "44, 57, 105, 178"
+  },
+  "TextColor": {
+    "Color": "255, 255, 255, 255"
+  }
+}
